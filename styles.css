@@ -1,0 +1,274 @@
+:root {
+  /* --- Colores Base (Neutros) --- */
+  --white: #FFFFFF;
+  --black: #000000;
+  --grey-200: #D8D8D8;
+  --navy-200: #BBC0FF; /* Nota: Revisa si es #BBCOFF o similar en tu Figma */
+  --navy-800: #33397A;
+  --navy-900: #1C204B;
+  --navy-950: #081323;
+
+  /* --- Colores de Actividad (Tu "Tema" dinámico) --- */
+  /* Estos son los que usarás para los fondos de las tarjetas o iconos */
+  --color-orange: #FF8B64;
+  --color-purple-500: #2578C9; /* Usando el color de la muestra de Figma */
+  --color-purple-600: #5747EA;
+  --color-purple-700: #7335D2;
+  --color-blue-300: #55C2E6;
+  --color-pink: #FF5E7D;
+  --color-green: #4BCF82;
+  --color-yellow: #F1C75B;
+
+  /* --- Colores de Sistema / Estado --- */
+  --active-text: var(--white);
+  --inactive-text: var(--grey-200);
+  --card-bg-dark: #1a1e2e; /* Color oscuro para la parte inferior de la tarjeta */
+
+    --ff:"Rubik", sans-serif;
+
+
+}
+
+*,::before,*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    box-sizing: inherit;
+    font-family: var(--ff);
+    color: var(--navy-200);
+}
+
+img{
+    display: block;
+    max-width: 100%;
+    width: 4rem;
+    object-fit: contain;
+}
+
+body{
+    background-color: var(--navy-950);
+    padding: 2rem;
+}
+
+
+/* main content */
+.main-content{
+    max-width: 400px;
+    width: 100%;
+    display: grid;
+    gap: 1rem;
+    margin: 0 auto;
+}
+
+.active-color{
+    color: var(--white);
+}
+
+
+/* perfil */
+.perfil{
+    background-color: var(--navy-900);
+    border-radius: 1rem;
+}
+.avatar{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding: 2rem;
+    background-color: var(--color-purple-600);
+    border-radius: 1rem;
+}
+
+.name{
+    font-weight: 200;
+    color: var(--white);
+}
+
+.avatar-img{
+    background-color: var(--white);
+    border-radius: 50%;
+    padding: .2rem;
+}
+
+.time{
+    display: flex;
+    justify-content: space-around;
+    padding:2rem 1rem;
+    border-radius: 0 0 1rem 1rem;
+    
+}
+
+
+
+
+/* events cards */
+
+.card__img{
+    border-radius: 1rem 1rem 0 0;
+    width: 100%;
+    height: auto;
+}
+.card__img img{
+    height: 4rem;
+    justify-self: end;
+}
+
+
+/* card colors */
+
+.orange{
+    background-color: var(--color-orange);
+}
+
+.blue{
+    background-color: var(--color-blue-300);
+}
+
+.red{
+    background-color: var(--color-pink);
+}
+
+.green{
+    background-color: var(--color-green);
+}
+
+.purpule{
+    background-color: var(--color-purple-700);
+}
+
+.yellow{
+    background-color: var(--color-yellow);
+}
+
+
+.card{
+    border-radius: 1rem;
+}
+
+.card__info{
+    padding: 2rem 1rem;
+    display: grid;
+    background-color: var(--navy-900);
+    gap: 1rem;
+    border-radius: .9rem;
+}
+
+.card__info-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card__info-header img{
+ width: 2rem;
+}
+
+.card__info-header h3{
+    font-weight: 400;
+}
+
+.card__info-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.current-time{
+    font-size: 2rem;
+    font-weight: 300;
+}
+
+
+/* tablet disign */
+
+@media(min-width: 800px){
+    .main-content{
+        max-width: 800px;
+        width: 100%;
+        margin-inline: auto;
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-columns: auto;
+    }
+
+    .perfil{
+        grid-column: 1/4;
+        
+    }
+    
+    .card__info{
+        padding: 2rem;
+    }
+
+    .card__info-footer{
+        display: grid;
+        gap: 1rem;
+    }
+
+    .current-time{
+        font-size: 4rem;
+    }
+    
+}
+
+
+/* desktop disign */
+
+@media (min-width: 1100px) {
+    .main-content{
+        max-width: 1100px;
+        width: 100%;
+        margin:0 auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-columns: auto;
+        align-items: stretch;
+        gap: 1rem;
+        
+    }
+    .perfil{
+        flex: 1;
+        grid-column: 1/1;
+        grid-row: 1/3;
+        display: grid;
+        margin: 0;
+    }
+    .avatar{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+
+
+    }
+
+    .avatar__info{
+        display: grid;
+    }
+
+    .name{
+        font-size: 2rem;
+        
+    }
+
+    .time{
+        display: grid;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 1rem;
+    }
+       
+   
+}
+
+
+/*  */
+
+.btn:hover{
+    color: var(--white);
+    cursor: pointer;
+}
+

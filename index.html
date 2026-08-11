@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Frontend Mentor | Time tracking dashboard</title>
+</head>
+<body>
+
+<div class="main-content">
+  
+  <div class="perfil">
+    <div class="avatar">
+      <div class="avatar-img">
+        <img src="./images/image-jeremy.png" alt="">
+      </div>
+      
+      <div class="avatar__info">
+      <p>Report for</p>
+      <h3 class="name active-color">Jeremy Robson </h3>
+      </div>
+    </div>
+    <div class="time">
+      <p id="btn-daily" class="btn btn-daily">Daily</p>
+      <p id="btn-weekly" class="btn btn-weekly ">Weekly</p>
+      <p id="btn-monthly" class="btn btn-monthly">Monthly</p>
+    </div>
+  </div>
+
+
+
+
+
+  <!-- work card -->
+<div class="card orange" data-activity="Work">
+  <div class="card__img ">
+    <img src="./images/icon-work.svg" alt="work">
+  </div>
+  
+  <div class="card__info">
+    
+    <div class="card__info-header">
+      <h3 class="active-color">Work</h3>
+      <img src="./images/icon-ellipsis.svg" alt="">
+    </div>
+    
+    <div class="card__info-footer">
+      <p class="current-time active-color">current <!-- daily --></p>
+      <p class="previus-time">Previous <!-- daily --></p>
+    </div>
+  
+  </div>
+</div>
+
+  
+
+<!-- play card -->
+<div class="card blue" data-activity="Play">
+  
+  <div class="card__img ">
+    <img src="./images/icon-play.svg" alt="">
+  </div>
+  
+  <div class="card__info">
+  <div class="card__info-header">
+      <h3 class="active-color">Play</h3>
+      <img src="./images/icon-ellipsis.svg" alt="">
+    </div>
+    
+    
+    <div class="card__info-footer">
+      <p class="current-time active-color">current <!-- daily --></p>
+      <p class="previus-time">Previous <!-- daily --></p>
+    </div>
+    
+  </div>
+</div>
+  
+
+<!-- card study -->
+<div class="card red" data-activity="Study">
+  <div class="card__img ">
+    <img src="./images/icon-study.svg" alt="study">
+  </div>
+
+  <div class="card__info">
+    <div class="card__info-header" >
+       <h3 class="active-color ">Study</h3>
+       <img src="./images/icon-ellipsis.svg" alt="">
+    </div>
+     <div class="card__info-footer">
+      <p class="current-time active-color">current <!-- daily --></p>
+      <p class="previus-time">Previous <!-- daily --></p>
+     </div>
+      
+  </div>
+</div>
+ 
+<!-- exercise card -->
+
+<div class="card green" data-activity="Exercise">
+  <div class="card__img ">
+    <img src="./images/icon-exercise.svg" alt="study">
+  </div>
+
+  <div class="card__info">
+    <div class="card__info-header">
+       <h3 class="active-color  ">Exercise</h3>
+       <img src="/images/icon-ellipsis.svg" alt="">
+    </div>
+     <div class="card__info-footer">
+      <p class="current-time active-color">current <!-- daily --></p>
+      <p class="previus-time">Previous <!-- daily --></p>
+     </div>
+      
+  </div>
+</div>
+
+<!-- social card -->
+<div class="card purpule" data-activity="Social">
+  <div class="card__img ">
+    <img src="./images/icon-social.svg" alt="study">
+  </div>
+
+  <div class="card__info">
+    <div class="card__info-header" >
+       <h3 class="active-color ">Social</h3>
+       <img src="/images/icon-ellipsis.svg" alt="">
+    </div>
+     <div class="card__info-footer">
+      <p class="current-time active-color">current <!-- daily --></p>
+      <p class="previus-time">Previous <!-- daily --></p>
+     </div>
+      
+  </div>
+</div>
+<!-- selfcare card -->
+<div class="card yellow" data-activity="Self Care">
+  <div class="card__img ">
+    <img src="./images/icon-self-care.svg" alt="study">
+  </div>
+
+  <div class="card__info">
+    <div class="card__info-header">
+       <h3 class="active-color ">Self Care</h3>
+       <img src="/images/icon-ellipsis.svg" alt="">
+    </div>
+     <div class="card__info-footer">
+      <p class="current-time active-color">current <!-- daily --></p>
+      <p class="previus-time">Previous <!-- daily --></p>
+     </div>
+      
+  </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
