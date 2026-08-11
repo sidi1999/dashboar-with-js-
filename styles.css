@@ -7,7 +7,6 @@
   --navy-800: #33397A;
   --navy-900: #1C204B;
   --navy-950: #081323;
-
   /* --- Colores de Actividad (Tu "Tema" dinámico) --- */
   /* Estos son los que usarás para los fondos de las tarjetas o iconos */
   --color-orange: #FF8B64;
@@ -18,12 +17,10 @@
   --color-pink: #FF5E7D;
   --color-green: #4BCF82;
   --color-yellow: #F1C75B;
-
   /* --- Colores de Sistema / Estado --- */
   --active-text: var(--white);
   --inactive-text: var(--grey-200);
   --card-bg-dark: #1a1e2e; /* Color oscuro para la parte inferior de la tarjeta */
-
     --ff:"Rubik", sans-serif;
 
 
@@ -52,7 +49,6 @@ body{
     background-color: var(--navy-950);
     padding: 2rem;
 }
-
 
 /* main content */
 .main-content{
@@ -100,25 +96,19 @@ body{
     border-radius: 0 0 1rem 1rem;
     
 }
-
-
-
-
 /* events cards */
-
 .card__img{
     border-radius: 1rem 1rem 0 0;
     width: 100%;
     height: auto;
 }
+
 .card__img img{
     height: 4rem;
     justify-self: end;
 }
 
-
 /* card colors */
-
 .orange{
     background-color: var(--color-orange);
 }
